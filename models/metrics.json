@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "params": {
+    "ccp_alpha": 0.0002,
+    "max_depth": null,
+    "min_samples_leaf": 10
+  },
+  "comparison": {
+    "Always answer 'under $50K'": {
+      "cv_accuracy": 0.751707065681662,
+      "cv_auc": 0.5,
+      "train_accuracy": 0.7517070649830474
+    },
+    "Unrestricted tree": {
+      "cv_accuracy": 0.8187383882837997,
+      "cv_auc": 0.7800893196317147,
+      "train_accuracy": 0.9617304625492965
+    }
+  },
+  "cv_auc": 0.9034911344962152,
+  "cv_accuracy": 0.8547294165746807,
+  "cv_train_accuracy": 0.8586876649234803,
+  "test": {
+    "accuracy": 0.8554951033732318,
+    "auc": 0.9054775940912668,
+    "majority_accuracy": 0.7516866158868335,
+    "train_accuracy": 0.8584292282162191,
+    "train_auc": 0.9100102608567554,
+    "leaves": 55,
+    "depth": 16
+  },
+  "bands": {
+    "lower": {
+      "share_of_people": 0.5671381936887921,
+      "actual_rate": 0.0443207981580967
+    },
+    "moderate": {
+      "share_of_people": 0.25179542981501635,
+      "actual_rate": 0.320656871218669
+    },
+    "higher": {
+      "share_of_people": 0.1810663764961915,
+      "actual_rate": 0.7866586538461539
+    }
+  },
+  "rows": 45949,
+  "test_rows": 9190,
+  "rate": 0.24829702496245837,
+  "thresholds": {
+    "low": 0.15,
+    "high": 0.5
+  },
+  "feature_stats": {
+    "age": {
+      "min": 17.0,
+      "max": 90.0,
+      "median": 37.0
+    },
+    "education_num": {
+      "min": 1.0,
+      "max": 16.0,
+      "median": 10.0
+    },
+    "hours_per_week": {
+      "min": 1.0,
+      "max": 99.0,
+      "median": 40.0
+    },
+    "capital_gain": {
+      "min": 0.0,
+      "max": 99999.0,
+      "median": 0.0
+    },
+    "capital_loss": {
+      "min": 0.0,
+      "max": 4356.0,
+      "median": 0.0
+    }
+  }
+}
